@@ -1,4 +1,4 @@
-package palondrome
+package palindrome
 
 func IsIntPalindrome(x int) bool {
 	if x < 0 {
